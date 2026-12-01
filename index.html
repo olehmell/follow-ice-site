@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080e25">
+  <title>Follow The Ice — satellite radar monitoring of polar ice</title>
+  <meta name="description" content="Follow The Ice turns satellite radar into dated evidence about sea ice, glaciers and icebergs, even under cloud cover and during polar night.">
+  <meta property="og:title" content="Follow The Ice">
+  <meta property="og:description" content="Satellite radar monitoring of sea ice, glaciers and icebergs.">
+  <meta property="og:url" content="https://follow-ice.space/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;650;760;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="bar">
+      <a class="brand" href="#top"><span class="radar" aria-hidden="true"></span><span>Follow The Ice</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#product">Product</a>
+        <a href="#how">How it works</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-small" href="https://olehmell.github.io/nasa-space-apps-dancing-with-sar/arctic-demo/" target="_blank" rel="noopener">Live demo <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="kicker">Polar ice intelligence <span>· satellite radar</span></p>
+        <h1>Follow the Ice</h1>
+        <p class="lede">We turn satellite radar into dated evidence about sea ice, glaciers and icebergs. It works under cloud cover, beneath dry snow and through the polar night, when optical imagery sees nothing.</p>
+        <div class="cta">
+          <a class="btn" href="https://olehmell.github.io/nasa-space-apps-dancing-with-sar/arctic-demo/" target="_blank" rel="noopener">Open the interactive atlas <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="mailto:oleh@follow-ice.space">Talk to us</a>
+        </div>
+      </div>
+      <figure class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 400 400" role="presentation">
+          <defs>
+            <radialGradient id="sea" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#142142"/>
+              <stop offset="1" stop-color="#0c152a"/>
+            </radialGradient>
+            <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#5ce5df" stop-opacity="0"/>
+              <stop offset="1" stop-color="#5ce5df" stop-opacity=".35"/>
+            </linearGradient>
+          </defs>
+          <circle cx="200" cy="200" r="190" fill="url(#sea)" stroke="#324664"/>
+          <g fill="none" stroke="#34436c" stroke-width="1">
+            <circle cx="200" cy="200" r="140"/>
+            <circle cx="200" cy="200" r="90"/>
+            <circle cx="200" cy="200" r="40"/>
+            <path d="M200 10v380M10 200h380"/>
+          </g>
+          <path d="M148 120c30-22 84-26 116-6 22 14 34 38 26 62-6 18-24 22-30 40-8 26 8 48-12 66-22 20-62 14-86-4-24-18-30-40-48-50-20-12-34-30-26-58 8-26 34-34 60-50z" fill="#3b5a86" opacity=".55" stroke="#acb8d6" stroke-opacity=".35"/>
+          <g class="sweep"><path d="M200 200 L390 200 A190 190 0 0 0 334 66 Z" fill="url(#sweep)"/></g>
+          <g>
+            <circle cx="132" cy="268" r="9" fill="#ffd273"/><text x="132" y="272" text-anchor="middle">2</text>
+            <circle cx="168" cy="250" r="9" fill="#ffd273"/><text x="168" y="254" text-anchor="middle">3</text>
+            <circle cx="262" cy="238" r="9" fill="#ffd273"/><text x="262" y="242" text-anchor="middle">4</text>
+            <circle cx="238" cy="150" r="9" fill="#5ce5df"/><text x="238" y="154" text-anchor="middle">6</text>
+            <circle cx="296" cy="120" r="9" fill="#5ce5df"/><text x="296" y="124" text-anchor="middle">8</text>
+          </g>
+          <circle cx="306" cy="108" r="5" fill="#e7f434"/>
+        </svg>
+        <figcaption class="legend"><span class="dot yellow"></span>Sea ice and glaciers <span class="dot cyan"></span>Calving and icebergs</figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap section" id="product" aria-labelledby="product-title">
+      <p class="eyebrow">What we monitor</p>
+      <h2 id="product-title">Three ice events that move risk and logistics</h2>
+      <div class="grid three">
+        <article class="card">
+          <span class="tag yellow">Sea ice</span>
+          <h3>Freeze-up and break-up</h3>
+          <p>See when a passage starts to close. Freeze-up can narrow the window for community resupply and seasonal shipping.</p>
+        </article>
+        <article class="card">
+          <span class="tag yellow">Glaciers</span>
+          <h3>Glacier flow and advance</h3>
+          <p>Measure how fast outlet glaciers move toward the sea and spot unusual acceleration or advance across a fjord.</p>
+        </article>
+        <article class="card">
+          <span class="tag cyan">Icebergs</span>
+          <h3>Calving and drift</h3>
+          <p>Follow a rift as it widens, flag the calving event, then track the new iceberg's position, speed and area at sea.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" aria-labelledby="who-title">
+      <p class="eyebrow">Who it is for</p>
+      <h2 id="who-title">Evidence for people who plan around ice</h2>
+      <div class="grid three">
+        <article class="card plain">
+          <h3>Maritime planners</h3>
+          <p>Icebergs and late freeze-up affect shipping routes. Dated observations support route and timing decisions.</p>
+        </article>
+        <article class="card plain">
+          <h3>Northern communities and logistics</h3>
+          <p>Resupply depends on open water. Early signals about narrowing passages help schedule deliveries.</p>
+        </article>
+        <article class="card plain">
+          <h3>Polar researchers</h3>
+          <p>Aligned radar time series with sources and quality flags, ready to review instead of assembling by hand.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="how" aria-labelledby="how-title">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-title">From radar passes to ice events</h2>
+      <ol class="steps">
+        <li>
+          <span class="num">01</span>
+          <h3>Collect</h3>
+          <p>Retrieve new NASA–ISRO NISAR and Copernicus Sentinel‑1 radar scenes for each monitored area.</p>
+        </li>
+        <li>
+          <span class="num">02</span>
+          <h3>Align</h3>
+          <p>Put repeat observations on shared map grids, filter speckle and check quality.</p>
+        </li>
+        <li>
+          <span class="num">03</span>
+          <h3>Measure</h3>
+          <p>Compare image pairs to detect change and motion, match the same glacier or iceberg across dates.</p>
+        </li>
+        <li>
+          <span class="num">04</span>
+          <h3>Flag</h3>
+          <p>Record positions, areas, speeds and rift widths, and highlight calving, drift and fast flow for review.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="wrap section" aria-labelledby="demo-title">
+      <div class="panel demo">
+        <div>
+          <p class="eyebrow">Working prototype</p>
+          <h2 id="demo-title">Explore the interactive atlas</h2>
+          <p>Nine case studies across the Arctic and Antarctica: Arctic freeze-up, glacier flow at Hubbard Glacier, and the life of Antarctic iceberg A‑84 from a widening rift to drift at sea, including an experimental calving alert. The atlas began as our NASA Space Apps Challenge 2026 entry; we are now connecting it into an automated monitoring pipeline.</p>
+        </div>
+        <a class="btn" href="https://olehmell.github.io/nasa-space-apps-dancing-with-sar/arctic-demo/" target="_blank" rel="noopener">Open the demo <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="wrap section" id="team" aria-labelledby="team-title">
+      <p class="eyebrow">Team</p>
+      <h2 id="team-title">Built in Kyiv</h2>
+      <div class="grid two">
+        <article class="card person">
+          <div class="avatar" aria-hidden="true">OM</div>
+          <div>
+            <h3>Oleh Melnychuk</h3>
+            <p class="role">Founder &amp; CTO</p>
+            <p>Product and engineering lead. Builds the radar processing pipeline and the atlas.</p>
+            <a href="https://linkedin.com/in/olehmell" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="contact" aria-labelledby="contact-title">
+      <div class="panel contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Monitoring an area of ice?</h2>
+          <p>Tell us which region and which events matter to you. We are looking for early partners.</p>
+        </div>
+        <a class="btn" href="mailto:oleh@follow-ice.space">oleh@follow-ice.space</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <span>© 2026 Follow The Ice · Kyiv, Ukraine</span>
+      <span class="muted">Coastlines by <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> · Radar data: NASA–ISRO NISAR, Copernicus Sentinel‑1</span>
+    </div>
+  </footer>
+</body>
+</html>
